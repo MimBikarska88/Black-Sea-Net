@@ -1,1 +1,54 @@
 /data
+# Private datasets
+/data/
+/results/
+
+# Private datasets
+/data/
+/results/
+
+# Dataset formats
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.pkl
+*.pickle
+*.feather
+
+# Geospatial datasets
+*.nc
+*.tif
+*.tiff
+*.gpkg
+*.geojson
+*.shp
+*.dbf
+
+# DVC private configuration
+.dvc/config.local
+.dvc/cache/
+.dvc/tmp/
+
+# Authentication credentials
+credentials.json
+token.json
+client_secret*.json
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Private generated figures
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+
+# Approved public example figures
+!example_*.png
+!example_*.pdf
