@@ -1,0 +1,5 @@
+outs:
+- md5: 20a527024eabc1c00d472bfca6930c12
+  size: 884960151
+  hash: md5
+  path: ghost.csv
